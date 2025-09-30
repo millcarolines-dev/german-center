@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9f9f9;
+  color: #333;
+}
+
+header {
+  background: #900C3F; /* бордово-красный, в стиле Германии */
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 20px;
+}
+
+form {
+  margin-top: 20px;
+}
+
+input, textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+}
+
+<main>
+    <h2>About Our Center</h2>
+    <p><b>Deutsche Sprache Zentrum</b> was founded in 2025 with the goal of helping 
+    students master the German language in a modern and friendly environment.</p>
+
+    <h3>Our Mission</h3>
+    <p>We believe that language is not just about grammar – it’s about communication, 
+    culture, and opening new opportunities.</p>
+
+    <h3>Our Values</h3>
+    <ul>
+        <li>Professional and experienced teachers</li>
+        <li>Individual approach to every student</li>
+        <li>Interactive lessons with real-life practice</li>
+        <li>Affordable prices and flexible schedule</li>
+    </ul>
+</main>
+
+body {
+    background-image: url("background-color.jpg");  /* background-color.jpg
+    background-size: cover;     
+    background-repeat: no-repeat; 
+    background-attachment: fixed; 
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
